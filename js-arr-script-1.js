@@ -70,17 +70,7 @@ console.log(filterItems(itemToFilter));
 //====================
 console.log("\n\nTask 3: Render the List in the Browser");
 
-// function removeItem2(itemToRemove) {
-//   console.log(shoppingList)
-//   console.log(itemToRemove);
-//   if (itemToRemove.length == 0) {
-//     console.log("Nothing to remove");
-//   } else {
-//     shoppingList.pop();
-//     console.log(shoppingList)
-//   }
-// }
-// console.log(removeItem2("Brocoly"));
+
 
 let taskInput = document.getElementById("taskInput");
 let addTaskButton = document.getElementById("addTaskButton");
@@ -114,28 +104,6 @@ addTaskButton.addEventListener("click", function () {
   shoppingList = [];
 });
 
-// addTaskButton.addEventListener("enter", function () {
-//   // shoppingList = [];
-//   // let taskText = taskInput.value;
-//   let taskText = prompt("Please enter a task!");
-
-//   if (taskText === "") {
-//     alert("Please enter a task!");
-//     return;
-//   }
-//   shoppingList.push(taskText);
-
-//   for (let i = 0; i < shoppingList.length; i++) {
-//     console.log(shoppingList[i]);
-//     // const element = shoppingList[i];
-//     let listItem = document.createElement("li");
-//     listItem.innerText = shoppingList[i];
-
-//     taskList.appendChild(listItem );
-//   }
-//   taskInput.value = ""; // Clear the input field
-//   shoppingList=[];
-// });
 
 taskList.addEventListener("click", function (event) {
   if (event.target.tagName === "LI") {
